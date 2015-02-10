@@ -4,7 +4,7 @@ tazewell is meant to be a stand-in for larger systems for development environmen
 
 ## Motivation
 
-Let's say your application depends on identity attributes from a system external to your application. Ideally you'd have an instance of this system running locally on your development machine. But [some systems](http://shibboleth.net/) are very heavy to install and have a lot of integration requirements that aren't always convenient and are rendered useless in situations where network connectivity is not available. Further, if your application only requires a small portion of the systems functionality then the time spent installing and configuring it could be better spent bootstrapping an integration environment that was just "good enough".
+Let's say your application depends on identity attributes from a system external to your application. Ideally you'd have an instance of this system running locally on your development machine. But [some systems](http://shibboleth.net/) are very heavy to install and have a lot of integration requirements that aren't always convenient and are rendered useless in situations where network connectivity is not available. Further, if your application only requires a small portion of the systems functionality then the time spent installing and configuring it could be better spent bootstrapping a local integration environment that was just "good enough".
 
 ## Solution
 
