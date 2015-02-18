@@ -23,7 +23,7 @@ Next, add a `META-INF/context.xml` file to your web application:
       configFile="jaas.conf"
       appName="sample2"/>
     <Valve className="org.apache.catalina.authenticator.BasicAuthenticator"/>
-    <Valve className="info.gherna.tazewell.valves.LdapRequestAttributesValve"
+    <Valve className="com.github.argherna.tazewell.valves.LdapRequestAttributesValve"
       baseDn="ou=sample,dc=example,dc=com"
       bindDn="cn=Your System ID,ou=sample,dc=example,dc=com"
       password="abcd1234"
